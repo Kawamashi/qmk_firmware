@@ -18,7 +18,6 @@
 #include QMK_KEYBOARD_H
 
 #include "keymap_french_frgo.h"
-//#include "sendstring_french_frgo.h"
 #include "features_conf.h"
 #include "features/custom_altgr_keys.h"
 #include "features/tap_hold_utilities.h"
